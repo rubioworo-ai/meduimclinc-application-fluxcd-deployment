@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Specialty Surgical & Clinical Center",
+  "description": "Real-time hospital appointment booking, patient intake records, and clinical treatment workspace with digital prescription builder for specialized dental, therapy, and surgical clinics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

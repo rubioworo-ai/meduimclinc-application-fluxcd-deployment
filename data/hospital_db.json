@@ -1,0 +1,232 @@
+{
+  "doctors": [
+    {
+      "id": "doc-dental-chen",
+      "name": "Dr. Arthur Chen, DDS, MD",
+      "title": "Chief Oral & Maxillofacial Surgeon",
+      "specialty": "oral_maxillofacial_surgery",
+      "specialtyLabel": "Dental & Maxillofacial Surgery",
+      "department": "Oral Surgery & Advanced Implantology",
+      "qualifications": "Harvard School of Dental Medicine · Johns Hopkins OMFS Residency",
+      "room": "Dental Surgical Suite 3B",
+      "image": "/src/assets/images/specialist_doctor_dentist_1792618732298.jpg",
+      "experienceYears": 16,
+      "bio": "Specializing in complex surgical extractions, bone grafting, dental implants, corrective jaw reconstruction, and facial trauma rehabilitation.",
+      "rating": 4.95,
+      "availableDays": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "timeSlots": [
+        "09:00 AM",
+        "10:00 AM",
+        "11:15 AM",
+        "01:30 PM",
+        "02:45 PM",
+        "04:00 PM"
+      ]
+    },
+    {
+      "id": "doc-ortho-jenkins",
+      "name": "Dr. Sarah Jenkins, MD, FAAOS",
+      "title": "Senior Outpatient Orthopedic Surgeon",
+      "specialty": "outpatient_surgical_care",
+      "specialtyLabel": "Advanced Outpatient Surgery",
+      "department": "Orthopedic & Reconstructive Surgery",
+      "qualifications": "Stanford Medicine · Hospital for Special Surgery Fellowship",
+      "room": "Operating Suite 1A",
+      "image": "/src/assets/images/specialist_doctor_surgeon_1792618731460.jpg",
+      "experienceYears": 18,
+      "bio": "Board-certified surgical authority in minimally invasive arthroscopy, sports trauma, rotator cuff repair, and same-day joint preservation procedures.",
+      "rating": 4.98,
+      "availableDays": [
+        "Monday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "timeSlots": [
+        "08:30 AM",
+        "09:45 AM",
+        "11:00 AM",
+        "01:15 PM",
+        "02:30 PM",
+        "03:45 PM"
+      ]
+    },
+    {
+      "id": "doc-therapy-vance",
+      "name": "Dr. David Vance, DPT, OCS",
+      "title": "Lead Physical Rehabilitation Specialist",
+      "specialty": "orthopedic_physical_therapy",
+      "specialtyLabel": "Orthopedic & Physical Therapy",
+      "department": "Kinetic Rehabilitation & Sports Therapy",
+      "qualifications": "Northwestern University DPT · Orthopaedic Clinical Specialist (OCS)",
+      "room": "Therapy Pavilion 2C",
+      "image": "/src/assets/images/specialist_doctor_therapist_1792618732799.jpg",
+      "experienceYears": 12,
+      "bio": "Expert in post-surgical biomechanical rehabilitation, kinetic gait restoration, targeted spinal decompression, and chronic musculoskeletal recovery.",
+      "rating": 4.92,
+      "availableDays": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Saturday"
+      ],
+      "timeSlots": [
+        "09:15 AM",
+        "10:30 AM",
+        "11:45 AM",
+        "02:00 PM",
+        "03:15 PM",
+        "04:30 PM"
+      ]
+    }
+  ],
+  "appointments": [
+    {
+      "id": "APT-7412",
+      "patientName": "Eleanor Vance",
+      "patientPhone": "(555) 234-8901",
+      "patientEmail": "eleanor.vance@example.com",
+      "patientAge": 38,
+      "gender": "female",
+      "department": "Oral Surgery & Advanced Implantology",
+      "specialty": "oral_maxillofacial_surgery",
+      "doctorId": "doc-dental-chen",
+      "doctorName": "Dr. Arthur Chen, DDS, MD",
+      "appointmentDate": "2026-10-21",
+      "timeSlot": "09:00 AM",
+      "reasonForVisit": "Lower right molar impaction pain and surgical consultation",
+      "allergiesMedicalHistory": "Penicillin allergy: None. Mild seasonal rhinitis.",
+      "priority": "routine",
+      "status": "treatment_completed",
+      "checkInTime": "2026-10-21T17:44:59.858Z",
+      "consultationStartTime": "2026-10-21T18:14:59.858Z",
+      "completedTime": "2026-10-21T18:44:59.858Z",
+      "treatmentId": "TRT-1029",
+      "createdAt": "2026-10-19T21:44:59.858Z",
+      "updatedAt": "2026-10-21T18:44:59.858Z"
+    },
+    {
+      "id": "APT-8194",
+      "patientName": "Marcus Sterling",
+      "patientPhone": "(555) 472-9182",
+      "patientEmail": "marcus.sterling@example.com",
+      "patientAge": 46,
+      "gender": "male",
+      "department": "Orthopedic & Reconstructive Surgery",
+      "specialty": "outpatient_surgical_care",
+      "doctorId": "doc-ortho-jenkins",
+      "doctorName": "Dr. Sarah Jenkins, MD, FAAOS",
+      "appointmentDate": "2026-10-21",
+      "timeSlot": "11:00 AM",
+      "reasonForVisit": "Right knee acute twisting injury during athletic drill; persistent swelling and locking sensation.",
+      "allergiesMedicalHistory": "Sulfa drugs. Hypertension (controlled with Lisinopril).",
+      "priority": "urgent",
+      "status": "in_consultation",
+      "checkInTime": "2026-10-21T20:59:59.858Z",
+      "consultationStartTime": "2026-10-21T21:29:59.858Z",
+      "createdAt": "2026-10-20T21:44:59.858Z",
+      "updatedAt": "2026-10-21T21:29:59.858Z"
+    },
+    {
+      "id": "APT-9243",
+      "patientName": "Claire Abernathy",
+      "patientPhone": "(555) 781-6450",
+      "patientEmail": "claire.abernathy@example.com",
+      "patientAge": 29,
+      "gender": "female",
+      "department": "Kinetic Rehabilitation & Sports Therapy",
+      "specialty": "orthopedic_physical_therapy",
+      "doctorId": "doc-therapy-vance",
+      "doctorName": "Dr. David Vance, DPT, OCS",
+      "appointmentDate": "2026-10-21",
+      "timeSlot": "02:00 PM",
+      "reasonForVisit": "Post-op ACL reconstruction rehabilitation evaluation (Week 6 mobility assessment).",
+      "allergiesMedicalHistory": "Latex allergy. No prior major illnesses.",
+      "priority": "routine",
+      "status": "checked_in",
+      "checkInTime": "2026-10-21T21:34:59.858Z",
+      "createdAt": "2026-10-18T21:44:59.858Z",
+      "updatedAt": "2026-10-21T21:34:59.858Z"
+    },
+    {
+      "id": "APT-9820",
+      "patientName": "Julian Hayes",
+      "patientPhone": "(555) 619-3384",
+      "patientEmail": "julian.hayes@example.com",
+      "patientAge": 52,
+      "gender": "male",
+      "department": "Oral Surgery & Advanced Implantology",
+      "specialty": "oral_maxillofacial_surgery",
+      "doctorId": "doc-dental-chen",
+      "doctorName": "Dr. Arthur Chen, DDS, MD",
+      "appointmentDate": "2026-10-21",
+      "timeSlot": "04:00 PM",
+      "reasonForVisit": "Pre-implant sinus lift consultation and 3D CBCT bone density review.",
+      "allergiesMedicalHistory": "No known drug allergies.",
+      "priority": "routine",
+      "status": "scheduled",
+      "createdAt": "2026-10-17T21:44:59.858Z",
+      "updatedAt": "2026-10-17T21:44:59.858Z"
+    }
+  ],
+  "treatments": [
+    {
+      "id": "TRT-1029",
+      "appointmentId": "APT-7412",
+      "doctorId": "doc-dental-chen",
+      "doctorName": "Dr. Arthur Chen, DDS, MD",
+      "patientName": "Eleanor Vance",
+      "patientAge": 38,
+      "chiefComplaint": "Severe localized pain on lower right quadrant (tooth #30) with recurrent pericoronitis and chewing tenderness.",
+      "vitalSigns": {
+        "bloodPressure": "118/76 mmHg",
+        "heartRate": "72 bpm",
+        "temperature": "98.4 °F",
+        "oxygenSaturation": "99%",
+        "respiratoryRate": "16 rpm"
+      },
+      "clinicalObservations": "Marked erythema surrounding operculum tooth #30. Panoramic radiograph indicates deep mesioangular impaction adjacent to inferior alveolar nerve margin. No purulent exudate observed.",
+      "diagnosis": "Mesioangular Impaction with Pericoronal Inflammation (K01.1)",
+      "diagnosisCode": "K01.1",
+      "procedurePerformed": "Surgical extraction of impacted lower molar under local infiltration with 2% lidocaine + 1:100k epinephrine. Copious sterile saline debridement and 4-0 Vicryl suturing.",
+      "prescriptions": [
+        {
+          "id": "rx-1",
+          "medication": "Amoxicillin / Clavulanate",
+          "dosage": "875/125 mg",
+          "frequency": "Every 12 hours (BID)",
+          "duration": "7 days",
+          "instructions": "Take with food and full glass of water. Complete full course."
+        },
+        {
+          "id": "rx-2",
+          "medication": "Ketorolac Tromethamine",
+          "dosage": "10 mg",
+          "frequency": "Every 6 hours as needed",
+          "duration": "5 days",
+          "instructions": "For acute surgical discomfort. Do not exceed 40mg per 24 hours."
+        },
+        {
+          "id": "rx-3",
+          "medication": "Chlorhexidine Gluconate 0.12%",
+          "dosage": "15 mL oral rinse",
+          "frequency": "Twice daily",
+          "duration": "10 days",
+          "instructions": "Gentle warm oral rinse 30 seconds after morning and evening meals. Do not rinse vigorously."
+        }
+      ],
+      "followUpRecommendations": "Suture resorption inspection scheduled in 10 days. Soft cold diet for first 48 hours. Avoid straw usage or smoking.",
+      "followUpDate": "2026-10-31",
+      "recordedAt": "2026-10-21T18:44:59.858Z",
+      "discharged": true
+    }
+  ],
+  "lastUpdated": "2026-10-21T21:45:05.870Z"
+}
