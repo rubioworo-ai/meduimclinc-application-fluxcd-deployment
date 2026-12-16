@@ -2,7 +2,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: medium-clinic-app
-  namespace: default
+  namespace: demo1
   labels:
     app: medium-clinic-app
 spec:
