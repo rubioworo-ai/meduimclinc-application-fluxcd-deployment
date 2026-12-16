@@ -89,6 +89,26 @@
   ],
   "appointments": [
     {
+      "id": "APT-4966",
+      "patientName": "ubioworo rukevwe",
+      "patientPhone": "+3463735727826",
+      "patientEmail": "rubioworo@gmail.com",
+      "patientAge": 32,
+      "gender": "other",
+      "department": "Oral Surgery & Advanced Implantology",
+      "specialty": "oral_maxillofacial_surgery",
+      "doctorId": "doc-dental-chen",
+      "doctorName": "Dr. Arthur Chen, DDS, MD",
+      "appointmentDate": "2026-12-30",
+      "timeSlot": "01:30 PM",
+      "reasonForVisit": "my head is hot i need some drug to drink and keep myself clean",
+      "allergiesMedicalHistory": "none",
+      "priority": "routine",
+      "status": "scheduled",
+      "createdAt": "2026-12-16T07:35:17.135Z",
+      "updatedAt": "2026-12-16T07:35:17.135Z"
+    },
+    {
       "id": "APT-7412",
       "patientName": "Eleanor Vance",
       "patientPhone": "(555) 234-8901",
@@ -228,5 +248,5 @@
       "discharged": true
     }
   ],
-  "lastUpdated": "2026-10-21T21:45:05.870Z"
+  "lastUpdated": "2026-12-16T07:35:17.135Z"
 }
