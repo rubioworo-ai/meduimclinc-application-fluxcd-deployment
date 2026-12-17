@@ -1,0 +1,12 @@
+---
+apiVersion: source.toolkit.fluxcd.io/v1
+kind: Bucket
+metadata:
+  name: bitcoin-minio
+  namespace: flux-system
+spec:
+  bucketName: fluxbucket
+  endpoint: minio.minio-system.svc.cluster.local:9000
+  insecure: true
+  interval: 30s
+  provider: generic

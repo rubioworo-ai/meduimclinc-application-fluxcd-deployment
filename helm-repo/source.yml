@@ -1,0 +1,13 @@
+apiVersion: source.toolkit.fluxcd.io/v1
+kind: OCIRepository
+metadata:
+  name: bitnami-nginx-chart
+  namespace: flux-system
+spec:
+  interval: 5m
+  url: oci://registry-1.docker.io/bitnamicharts/nginx
+  layerSelector:
+    mediaType: "application/vnd.cncf.helm.chart.content.v1.tar+gzip"
+    operation: extract
+  ref:
+    tag: 25.2.22

@@ -1,0 +1,15 @@
+---
+apiVersion: source.toolkit.fluxcd.io/v1
+kind: OCIRepository
+metadata:
+  name: nginx-app-chart
+  namespace: flux-system
+spec:
+  interval: 1m0s
+  layerSelector:
+    mediaType: application/vnd.cncf.helm.chart.content.v1.tar+gzip
+    operation: extract
+  provider: generic
+  ref:
+    tag: 0.2.0
+  url: oci://quay.io/ubiowororuki/charts/nginx-app
